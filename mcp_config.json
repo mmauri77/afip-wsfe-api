@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "afip-wsfe": {
+      "command": "python",
+      "args": ["mcp_server.py"],
+      "cwd": "/Users/martin.mauri/python_projects/afip-wsfe-api",
+      "env": {
+        "AFIP_API_BASE": "http://localhost:8000",
+        "PYTHONPATH": "/Users/martin.mauri/python_projects/afip-wsfe-api"
+      }
+    }
+  }
+}

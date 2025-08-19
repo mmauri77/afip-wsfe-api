@@ -5,3 +5,5 @@ fastapi==0.115.0
 uvicorn==0.30.6
 cryptography==42.0.5
 reportlab==4.2.2
+requests>=2.31.0
+mcp>=0.1.0
