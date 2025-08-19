@@ -1,0 +1,7 @@
+git+https://github.com/reingart/pyafipws.git
+zeep==4.3.1
+python-dotenv==1.0.1
+fastapi==0.115.0
+uvicorn==0.30.6
+cryptography==42.0.5
+reportlab==4.2.2
